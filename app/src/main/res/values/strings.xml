@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">AIMS Banquet</string>
+    <string name="portal_header_title">AIMS BANQUET HALL</string>
+    <string name="portal_header_subtitle">Asian Institute of Maritime Studies • Venue &amp; 5th Deck</string>
+    <string name="portal_select_title">SELECT PORTAL</string>
+    <string name="portal_student_title">Student App</string>
+    <string name="portal_student_desc">Reserve the AIMS Banquet Hall, check booked events, and explore the 5th Deck.</string>
+    <string name="portal_admin_title">Admin Coordinator App</string>
+    <string name="portal_admin_desc">Review reservation requests, verify schedules, and approve or decline bookings.</string>
+    <string name="student_login_title">STUDENT SIGN IN</string>
+    <string name="student_register_title">STUDENT REGISTRATION</string>
+    <string name="admin_login_title">COORDINATOR SIGN IN</string>
+    <string name="label_student_no">Student No.</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_department">Department / Course</string>
+    <string name="label_year_level">Year Level</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="label_username">Username</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="btn_logout">Sign Out</string>
+    <string name="cd_banquet_hall_hero">AIMS Banquet Hall interior with brass chandeliers and twilight harbor windows</string>
+    <string name="cd_fifth_deck_hero">AIMS 5th Deck rooftop terrace and maritime lounge overlooking bay waters</string>
+    <string name="cd_app_emblem">AIMS Banquet Hall maritime crest</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AIMS Banquet",
+  "description": "AIMS Banquet Hall reservation app with Student and Admin Coordinator portals, flexible date/time booking, event calendar, and 5th Deck showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
